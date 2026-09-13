@@ -289,6 +289,7 @@ Frontend, UI, deployment, repository understanding, and engineering workflow ski
   Source: OrangeBot · Popularity: 46.4k weekly installs, 778 stars on OrangeBot.
 
 - **[Supabase Postgres Best Practices](https://orangebot.ai/s/supabase-postgres-best-practices)**  
+- [mblode/agent-skills](https://github.com/mblode/agent-skills) - Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills`
   Supabase and Postgres best practices for schema design, RLS, queries, migrations, and backend data workflows.  
   Tags: `Supabase` `Postgres` `Database`  
   Source: OrangeBot · Popularity: 54.0k weekly installs, 1.7k stars on OrangeBot.

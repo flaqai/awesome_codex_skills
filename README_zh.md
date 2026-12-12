@@ -56,10 +56,10 @@
 
 | Metric | Count |
 |---|---:|
-| Skill 总数 | 88 |
+| Skill 总数 | 89 |
 | 分类数 | 8 |
 | 中文原生 Skill | 20 |
-| 最后更新 | 2026-07-14 |
+| 最后更新 | 2026-12-12 |
 
 ## 精选 Skill
 
@@ -656,6 +656,13 @@
   营销活动规划 Skill，用于目标、渠道、信息、时间线、预算和上线清单。  
   标签: `Marketing` `Campaign` `Planning`  
   来源: SkillsMP · 热度: SkillsMP 创作者页面，提供 GitHub stars、forks 和安装元数据。
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  3 个 MIT Agent Skills（mcpmails-physical、mcpmails-hyper-abm、mcpmails-bespoke-negotiator）与远程 Streamable HTTP MCP 服务（https://mcpmails.com/mcp），用于发送实体 USPS 邮件（明信片、平信、带电子回执的 Certified Mail、MICR 支票、批量 CSV 与 EDDM）及自定义域名邮件。  
+  标签: `USPS` `Direct Mail` `MCP` `x402`  
+  来源: GitHub · 热度: 已发布至 skills.sh（skills.sh/fliclabs/mcpmails-mcp）及官方 MCP Registry（com.mcpmails/mcpmails）。  
+  安装: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  注意: 邮费报价与 USPS 投递路线查询免鉴权免费；实际实体邮寄按件通过 Stripe Checkout 或 HTTP x402 Base 主网 USDC 结算。
 
 ### 行业能力与合规
 

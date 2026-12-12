@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Skill 수 | 68 |
+| Skill 수 | 69 |
 | 카테고리 수 | 8 |
-| 마지막 업데이트 | 2026-07-14 |
+| 마지막 업데이트 | 2026-12-12 |
 
 ## 추천 Skill
 
@@ -507,6 +507,13 @@ SEO, 카피, 출시 자료, 캠페인, 성장 워크플로를 위한 Skill입니
   목표, 채널, 메시지, 타임라인, 예산, 런칭 체크리스트를 위한 마케팅 캠페인 계획 Skill.  
   태그: `Marketing` `Campaign` `Planning`  
   출처: SkillsMP · 인기 지표: SkillsMP 크리에이터 페이지에 GitHub stars, forks, 설치 메타데이터 제공.
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  실제 미국 USPS 우편(엽서, 일반 우편, 전자 반송 영수증 포함 등기, MICR 수표, 대량 CSV, EDDM) 및 커스텀 도메인 이메일 발송을 위한 3개의 MIT Agent Skills와 Streamable HTTP MCP(https://mcpmails.com/mcp).  
+  태그: `USPS` `Direct Mail` `MCP` `x402`  
+  출처: GitHub · 인기 지표: skills.sh(skills.sh/fliclabs/mcpmails-mcp) 및 공식 MCP Registry(com.mcpmails/mcpmails)에 게시됨.  
+  설치: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  참고: USPS 견적 및 경로 조회는 키 없이 무료이며, 실제 우편 발송은 Stripe Checkout 또는 HTTP x402 Base Mainnet USDC로 건당 결제됩니다.
 
 ### 산업별 기능 및 컴플라이언스
 

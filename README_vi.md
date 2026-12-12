@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Tổng số Skill | 68 |
+| Tổng số Skill | 69 |
 | Số danh mục | 8 |
-| Cập nhật cuối | 2026-07-14 |
+| Cập nhật cuối | 2026-12-12 |
 
 ## Skill nổi bật
 
@@ -507,6 +507,13 @@ Skill cho SEO, nội dung, tài sản ra mắt, chiến dịch và quy trình t�
   Skill lập kế hoạch chiến dịch marketing cho mục tiêu, kênh, thông điệp, timeline, ngân sách.  
   Thẻ: `Marketing` `Campaign` `Planning`  
   Nguồn: SkillsMP · Độ phổ biến: Trang SkillsMP với GitHub stars, forks và metadata cài đặt.
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  3 MIT Agent Skills và máy chủ Streamable HTTP MCP (https://mcpmails.com/mcp) để gửi thư USPS vật lý thật (bưu thiếp, thư thường, Certified Mail kèm biên nhận điện tử, séc MICR, CSV hàng loạt, EDDM) và email tên miền riêng.  
+  Thẻ: `USPS` `Direct Mail` `MCP` `x402`  
+  Nguồn: GitHub · Độ phổ biến: Đã xuất bản trên skills.sh (skills.sh/fliclabs/mcpmails-mcp) và Official MCP Registry (com.mcpmails/mcpmails).  
+  Cài đặt: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  Ghi chú: Tra cứu báo giá và tuyến USPS miễn phí không cần khóa; gửi thư thật thanh toán theo từng bưu phẩm qua Stripe Checkout hoặc HTTP x402 Base Mainnet USDC.
 
 ### Ngành dọc & Tuân thủ
 

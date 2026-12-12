@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Total Skill | 68 |
+| Total Skill | 69 |
 | Kategori | 8 |
-| Terakhir diperbarui | 2026-07-14 |
+| Terakhir diperbarui | 2026-12-12 |
 
 ## Skill Unggulan
 
@@ -507,6 +507,13 @@ Skill untuk SEO, copy, aset peluncuran, kampanye, dan workflow pertumbuhan.
   Skill perencanaan kampanye marketing untuk tujuan, saluran, pesan, timeline, anggaran, dan checklist.  
   Tag: `Marketing` `Campaign` `Planning`  
   Sumber: SkillsMP · Popularitas: Halaman SkillsMP dengan GitHub stars, forks, dan metadata instalasi.
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  3 MIT Agent Skills dan server Streamable HTTP MCP (https://mcpmails.com/mcp) untuk mengirim surat fisik USPS nyata (kartu pos, surat First-Class, Certified Mail + Return Receipt elektronik, cek MICR, CSV massal, EDDM) serta email domain khusus.  
+  Tag: `USPS` `Direct Mail` `MCP` `x402`  
+  Sumber: GitHub · Popularitas: Dipublikasikan di skills.sh (skills.sh/fliclabs/mcpmails-mcp) dan Official MCP Registry (com.mcpmails/mcpmails).  
+  Instal: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  Catatan: Cek tarif dan rute USPS gratis tanpa kunci; pengiriman fisik nyata dibayar per item melalui Stripe Checkout atau HTTP x402 Base Mainnet USDC.
 
 ### Industri & Kepatuhan
 

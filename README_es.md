@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Total de Skills | 68 |
+| Total de Skills | 69 |
 | Categorías | 8 |
-| Última actualización | 2026-07-14 |
+| Última actualización | 2026-12-12 |
 
 ## Skills destacados
 
@@ -507,6 +507,13 @@ Skills para SEO, copy, materiales de lanzamiento, campañas y flujos de crecimie
   Skill de planificación de campañas para objetivos, canales, mensajes, cronogramas y presupuestos.  
   Etiquetas: `Marketing` `Campaign` `Planning`  
   Fuente: SkillsMP · Popularidad: Página SkillsMP con GitHub stars, forks y metadatos de instalación.
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  Tres Agent Skills bajo licencia MIT y servidor Streamable HTTP MCP (https://mcpmails.com/mcp) para enviar correo físico USPS real (postales, cartas, Certified Mail con acuse electrónico, cheques MICR, CSV masivo, EDDM) y correo con dominio propio.  
+  Etiquetas: `USPS` `Direct Mail` `MCP` `x402`  
+  Fuente: GitHub · Popularidad: Publicado en skills.sh (skills.sh/fliclabs/mcpmails-mcp) y en el Official MCP Registry (com.mcpmails/mcpmails).  
+  Instalar: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  Notas: Cotizaciones y rutas USPS gratuitas sin clave; los envíos físicos reales se pagan por pieza vía Stripe Checkout o HTTP x402 Base Mainnet USDC.
 
 ### Industria y cumplimiento
 

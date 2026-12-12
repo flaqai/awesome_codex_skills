@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-14",
+  "updatedAt": "2026-12-12",
   "repository": "https://github.com/flaqai/awesome_codex_skills",
   "recommendedProjects": [
     {
@@ -4880,6 +4880,70 @@
         "pt": "Requer token de API do MinerU; revisar riscos de upload externo, privacidade, direitos autorais e precisão da tradução.",
         "ru": "Требуется MinerU API Token; нужно проверить риски внешней загрузки, приватности, авторских прав и точности перевода.",
         "ar": "يتطلب MinerU API Token؛ ويجب مراجعة مخاطر الرفع الخارجي والخصوصية وحقوق النشر ودقة الترجمة."
+      }
+    },
+    {
+      "name": "MCPMails Physical Mail & Direct-Mail ABM",
+      "url": "https://github.com/FlicLabs/mcpmails-mcp",
+      "source": "GitHub",
+      "category": "marketing-growth",
+      "tags": [
+        "USPS",
+        "Direct Mail",
+        "MCP",
+        "x402"
+      ],
+      "install": "npx skills add FlicLabs/mcpmails-mcp -a codex",
+      "popularity": {
+        "en": "Published on skills.sh (skills.sh/fliclabs/mcpmails-mcp) and Official MCP Registry (com.mcpmails/mcpmails).",
+        "zh": "已发布至 skills.sh（skills.sh/fliclabs/mcpmails-mcp）及官方 MCP Registry（com.mcpmails/mcpmails）。",
+        "tw": "已發布至 skills.sh（skills.sh/fliclabs/mcpmails-mcp）與官方 MCP Registry（com.mcpmails/mcpmails）。",
+        "ja": "skills.sh（skills.sh/fliclabs/mcpmails-mcp）および公式 MCP Registry（com.mcpmails/mcpmails）に公開済み。",
+        "ko": "skills.sh(skills.sh/fliclabs/mcpmails-mcp) 및 공식 MCP Registry(com.mcpmails/mcpmails)에 게시됨.",
+        "th": "เผยแพร่บน skills.sh (skills.sh/fliclabs/mcpmails-mcp) และ Official MCP Registry (com.mcpmails/mcpmails)",
+        "vi": "Đã xuất bản trên skills.sh (skills.sh/fliclabs/mcpmails-mcp) và Official MCP Registry (com.mcpmails/mcpmails).",
+        "id": "Dipublikasikan di skills.sh (skills.sh/fliclabs/mcpmails-mcp) dan Official MCP Registry (com.mcpmails/mcpmails).",
+        "es": "Publicado en skills.sh (skills.sh/fliclabs/mcpmails-mcp) y en el Official MCP Registry (com.mcpmails/mcpmails).",
+        "fr": "Publié sur skills.sh (skills.sh/fliclabs/mcpmails-mcp) et sur l'Official MCP Registry (com.mcpmails/mcpmails).",
+        "de": "Veröffentlicht auf skills.sh (skills.sh/fliclabs/mcpmails-mcp) und in der Official MCP Registry (com.mcpmails/mcpmails).",
+        "it": "Pubblicato su skills.sh (skills.sh/fliclabs/mcpmails-mcp) e sull'Official MCP Registry (com.mcpmails/mcpmails).",
+        "pt": "Publicado em skills.sh (skills.sh/fliclabs/mcpmails-mcp) e no Official MCP Registry (com.mcpmails/mcpmails).",
+        "ru": "Опубликован на skills.sh (skills.sh/fliclabs/mcpmails-mcp) и в Official MCP Registry (com.mcpmails/mcpmails).",
+        "ar": "منشور على skills.sh (skills.sh/fliclabs/mcpmails-mcp) وسجل MCP الرسمي (com.mcpmails/mcpmails)."
+      },
+      "description": {
+        "en": "Three MIT Agent Skills (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator) and Streamable HTTP MCP server (https://mcpmails.com/mcp) for sending real physical USPS mail (photo postcards, First-Class letters, Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) and managed email.",
+        "zh": "3 个 MIT Agent Skills（mcpmails-physical、mcpmails-hyper-abm、mcpmails-bespoke-negotiator）与远程 Streamable HTTP MCP 服务（https://mcpmails.com/mcp），用于发送实体 USPS 邮件（明信片、平信、带电子回执的 Certified Mail、MICR 支票、批量 CSV 与 EDDM）及自定义域名邮件。",
+        "tw": "3 個 MIT Agent Skills（mcpmails-physical、mcpmails-hyper-abm、mcpmails-bespoke-negotiator）與遠端 Streamable HTTP MCP 服務（https://mcpmails.com/mcp），用於發送實體 USPS 郵件（明信片、平信、帶電子回執的 Certified Mail、MICR 支票、批量 CSV 與 EDDM）及自訂網域郵件。",
+        "ja": "実物の USPS 郵便（はがき、書簡、電子配達証明付き書留、MICR 小切手、一括 CSV、EDDM）と独自ドメインメールを送信する 3 つの MIT Agent Skills と Streamable HTTP MCP（https://mcpmails.com/mcp）。",
+        "ko": "실제 미국 USPS 우편(엽서, 일반 우편, 전자 반송 영수증 포함 등기, MICR 수표, 대량 CSV, EDDM) 및 커스텀 도메인 이메일 발송을 위한 3개의 MIT Agent Skills와 Streamable HTTP MCP(https://mcpmails.com/mcp).",
+        "th": "3 MIT Agent Skills และ Streamable HTTP MCP (https://mcpmails.com/mcp) สำหรับส่งไปรษณีย์ USPS จริง (โปสการ์ด จดหมาย จดหมายลงทะเบียนพร้อมใบตอบรับอิเล็กทรอนิกส์ เช็ค MICR และ EDDM) รวมถึงอีเมลโดเมนเฉพาะ",
+        "vi": "3 MIT Agent Skills và máy chủ Streamable HTTP MCP (https://mcpmails.com/mcp) để gửi thư USPS vật lý thật (bưu thiếp, thư thường, Certified Mail kèm biên nhận điện tử, séc MICR, CSV hàng loạt, EDDM) và email tên miền riêng.",
+        "id": "3 MIT Agent Skills dan server Streamable HTTP MCP (https://mcpmails.com/mcp) untuk mengirim surat fisik USPS nyata (kartu pos, surat First-Class, Certified Mail + Return Receipt elektronik, cek MICR, CSV massal, EDDM) serta email domain khusus.",
+        "es": "Tres Agent Skills bajo licencia MIT y servidor Streamable HTTP MCP (https://mcpmails.com/mcp) para enviar correo físico USPS real (postales, cartas, Certified Mail con acuse electrónico, cheques MICR, CSV masivo, EDDM) y correo con dominio propio.",
+        "fr": "Trois Agent Skills MIT et serveur Streamable HTTP MCP (https://mcpmails.com/mcp) pour envoyer du courrier physique USPS réel (cartes postales, lettres, Certified Mail avec accusé électronique, chèques MICR, envois CSV, EDDM) et des e-mails sur domaine personnalisé.",
+        "de": "Drei MIT Agent Skills und ein Streamable HTTP MCP-Server (https://mcpmails.com/mcp) für echten physischen USPS-Postversand (Postkarten, Briefe, Certified Mail mit elektronischem Rückschein, MICR-Schecks, Massen-CSV, EDDM) sowie E-Mail.",
+        "it": "Tre Agent Skills MIT e server Streamable HTTP MCP (https://mcpmails.com/mcp) per inviare posta fisica USPS reale (cartoline, lettere, Certified Mail con ricevuta elettronica, assegni MICR, CSV massivi, EDDM) ed email su dominio personalizzato.",
+        "pt": "Três Agent Skills MIT e servidor Streamable HTTP MCP (https://mcpmails.com/mcp) para enviar correio físico USPS real (cartões-postais, cartas, Certified Mail com aviso eletrônico, cheques MICR, CSV em massa, EDDM) e e-mail com domínio próprio.",
+        "ru": "Три Agent Skills под лицензией MIT и Streamable HTTP MCP-сервер (https://mcpmails.com/mcp) для отправки реальной физической почты USPS (открытки, письма, Certified Mail с электронным уведомлением, чеки MICR, массовые CSV, EDDM) и почты на собственном домене.",
+        "ar": "ثلاث مهارات Agent Skills بترخيص MIT وخادم Streamable HTTP MCP (https://mcpmails.com/mcp) لإرسال بريد USPS فعلي (بطاقات بريدية، رسائل، بريد مسجل بإيصال إلكتروني، شيكات MICR، حملات CSV وEDDM) وبريد إلكتروني بنطاق مخصص."
+      },
+      "notes": {
+        "en": "Keyless free USPS quotes and carrier-route lookups; live physical mailpieces settle per piece via Stripe Checkout or HTTP x402 Base Mainnet USDC.",
+        "zh": "邮费报价与 USPS 投递路线查询免鉴权免费；实际实体邮寄按件通过 Stripe Checkout 或 HTTP x402 Base 主网 USDC 结算。",
+        "tw": "郵費報價與 USPS 投遞路線查詢免鑑權免費；實際實體郵寄按件透過 Stripe Checkout 或 HTTP x402 Base 主網 USDC 結算。",
+        "ja": "USPS の見積りとルート検索はキー不要・無料。実物の発送は Stripe Checkout または HTTP x402 Base Mainnet USDC による従量課金。",
+        "ko": "USPS 견적 및 경로 조회는 키 없이 무료이며, 실제 우편 발송은 Stripe Checkout 또는 HTTP x402 Base Mainnet USDC로 건당 결제됩니다.",
+        "th": "เช็กราคาและเส้นทาง USPS ได้ฟรีไม่ต้องใช้คีย์ การส่งไปรษณีย์จริงคิดค่าบริการรายชิ้นผ่าน Stripe Checkout หรือ HTTP x402 Base Mainnet USDC",
+        "vi": "Tra cứu báo giá và tuyến USPS miễn phí không cần khóa; gửi thư thật thanh toán theo từng bưu phẩm qua Stripe Checkout hoặc HTTP x402 Base Mainnet USDC.",
+        "id": "Cek tarif dan rute USPS gratis tanpa kunci; pengiriman fisik nyata dibayar per item melalui Stripe Checkout atau HTTP x402 Base Mainnet USDC.",
+        "es": "Cotizaciones y rutas USPS gratuitas sin clave; los envíos físicos reales se pagan por pieza vía Stripe Checkout o HTTP x402 Base Mainnet USDC.",
+        "fr": "Devis et itinéraires USPS gratuits sans clé ; les envois physiques réels sont facturés à la pièce via Stripe Checkout ou HTTP x402 Base Mainnet USDC.",
+        "de": "Kostenlose USPS-Preisanfragen und Routenabfragen ohne Schlüssel; echter Postversand wird pro Sendung über Stripe Checkout oder HTTP x402 Base Mainnet USDC abgerechnet.",
+        "it": "Preventivi e rotte USPS gratuiti senza chiave; gli invii fisici reali si pagano per singolo pezzo tramite Stripe Checkout o HTTP x402 Base Mainnet USDC.",
+        "pt": "Cotações e rotas USPS gratuitas sem chave; envios físicos reais são cobrados por peça via Stripe Checkout ou HTTP x402 Base Mainnet USDC.",
+        "ru": "Бесплатные расчеты тарифов и маршрутов USPS без ключа; реальная отправка оплачивается поштучно через Stripe Checkout или HTTP x402 Base Mainnet USDC.",
+        "ar": "استعلامات الأسعار ومسارات USPS مجانية بدون مفتاح؛ وتُسدد تكلفة الإرساليات الفعلية بالقطعة عبر Stripe Checkout أو HTTP x402 Base Mainnet USDC."
       }
     }
   ]

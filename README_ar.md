@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| إجمالي Skills | 68 |
+| إجمالي Skills | 69 |
 | الفئات | 8 |
-| آخر تحديث | 2026-07-14 |
+| آخر تحديث | 2026-12-12 |
 
 ## Skills مميزة
 
@@ -507,6 +507,13 @@
   مهارة تخطيط الحملات التسويقية للأهداف والقنوات والرسائل والجداول والميزانيات.  
   الوسوم: `Marketing` `Campaign` `Planning`  
   المصدر: SkillsMP · الشعبية: صفحة SkillsMP مع GitHub stars وforks وبيانات التثبيت.
+
+- **[MCPMails Physical Mail & Direct-Mail ABM](https://github.com/FlicLabs/mcpmails-mcp)**  
+  ثلاث مهارات Agent Skills بترخيص MIT وخادم Streamable HTTP MCP (https://mcpmails.com/mcp) لإرسال بريد USPS فعلي (بطاقات بريدية، رسائل، بريد مسجل بإيصال إلكتروني، شيكات MICR، حملات CSV وEDDM) وبريد إلكتروني بنطاق مخصص.  
+  الوسوم: `USPS` `Direct Mail` `MCP` `x402`  
+  المصدر: GitHub · الشعبية: منشور على skills.sh (skills.sh/fliclabs/mcpmails-mcp) وسجل MCP الرسمي (com.mcpmails/mcpmails).  
+  التثبيت: `npx skills add FlicLabs/mcpmails-mcp -a codex`  
+  ملاحظات: استعلامات الأسعار ومسارات USPS مجانية بدون مفتاح؛ وتُسدد تكلفة الإرساليات الفعلية بالقطعة عبر Stripe Checkout أو HTTP x402 Base Mainnet USDC.
 
 ### الصناعات والامتثال
 

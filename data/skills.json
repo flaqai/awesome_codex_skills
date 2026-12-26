@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-14",
+  "updatedAt": "2026-12-26",
   "repository": "https://github.com/flaqai/awesome_codex_skills",
   "recommendedProjects": [
     {
@@ -4880,6 +4880,70 @@
         "pt": "Requer token de API do MinerU; revisar riscos de upload externo, privacidade, direitos autorais e precisão da tradução.",
         "ru": "Требуется MinerU API Token; нужно проверить риски внешней загрузки, приватности, авторских прав и точности перевода.",
         "ar": "يتطلب MinerU API Token؛ ويجب مراجعة مخاطر الرفع الخارجي والخصوصية وحقوق النشر ودقة الترجمة."
+      }
+    },
+    {
+      "name": "Bump Tools Audio Mastering & Music Rig MCP",
+      "url": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+      "source": "GitHub",
+      "category": "creative-media",
+      "tags": [
+        "Audio",
+        "Mastering",
+        "LUFS",
+        "MCP"
+      ],
+      "install": "npx skills add BumpIntoPresent/bump-tools-mcp -a codex",
+      "popularity": {
+        "en": "Published on skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) and Official MCP Registry (fm.bump.tools/bump-tools).",
+        "zh": "已发布至 skills.sh（skills.sh/bumpintopresent/bump-tools-mcp）及官方 MCP Registry（fm.bump.tools/bump-tools）。",
+        "tw": "已發布至 skills.sh（skills.sh/bumpintopresent/bump-tools-mcp）與官方 MCP Registry（fm.bump.tools/bump-tools）。",
+        "ja": "skills.sh（skills.sh/bumpintopresent/bump-tools-mcp）および公式 MCP Registry（fm.bump.tools/bump-tools）に公開。",
+        "ko": "skills.sh(skills.sh/bumpintopresent/bump-tools-mcp) 및 공식 MCP Registry(fm.bump.tools/bump-tools)에 게시됨.",
+        "th": "เผยแพร่บน skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) และ Official MCP Registry (fm.bump.tools/bump-tools)",
+        "vi": "Đã xuất bản trên skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) và Official MCP Registry (fm.bump.tools/bump-tools).",
+        "id": "Dipublikasikan di skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) dan Official MCP Registry (fm.bump.tools/bump-tools).",
+        "es": "Publicado en skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) y en el Official MCP Registry (fm.bump.tools/bump-tools).",
+        "fr": "Publié sur skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) et sur l'Official MCP Registry (fm.bump.tools/bump-tools).",
+        "de": "Veröffentlicht auf skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) und in der Official MCP Registry (fm.bump.tools/bump-tools).",
+        "it": "Pubblicato su skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) e sull'Official MCP Registry (fm.bump.tools/bump-tools).",
+        "pt": "Publicado em skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) e no Official MCP Registry (fm.bump.tools/bump-tools).",
+        "ru": "Опубликован на skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) и в Official MCP Registry (fm.bump.tools/bump-tools).",
+        "ar": "منشور على skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) وسجل MCP الرسمي (fm.bump.tools/bump-tools)."
+      },
+      "description": {
+        "en": "Eight MIT Agent Skills and a Remote Streamable HTTP MCP server (https://tools.bump.fm/api/mcp) exposing 36 deterministic audio mastering, EBU R128 LUFS metering, BPM/key detection, cover art checking, stem prep, split sheet, royalty CSV auditing, DJ library migration, and guitar rig physics tools.",
+        "zh": "8 个 MIT Agent Skills 与远程 Streamable HTTP MCP 服务（https://tools.bump.fm/api/mcp），提供 36 个确定性音频母带、EBU R128 LUFS 响度测量、BPM/调性检测、封面核验、分轨质检、分账单、版税 CSV 审计、DJ 曲库转换与吉他设备工具。",
+        "tw": "8 個 MIT Agent Skills 與遠端 Streamable HTTP MCP 服務（https://tools.bump.fm/api/mcp），提供 36 個確定性音訊母帶、EBU R128 LUFS 響度測量、BPM/調性偵測、封面核驗、分軌質檢、分帳單、版稅 CSV 審計、DJ 曲庫轉換與吉他設備工具。",
+        "ja": "8 つの MIT Agent Skills とリモート Streamable HTTP MCP サーバー（https://tools.bump.fm/api/mcp）。マスタリング、EBU R128 LUFS 測定、BPM/キー検出、ステム検証、印税 CSV 監査、DJ ライブラリ変換、ギターリグ計算など 36 の確定論的音楽ツールを提供。",
+        "ko": "8개의 MIT Agent Skills와 원격 Streamable HTTP MCP 서버(https://tools.bump.fm/api/mcp)로 오디오 마스터링, EBU R128 LUFS 측정, BPM/키 감지, 스템 점검, 로열티 CSV 감사, DJ 라이브러리 변환 및 기타 리그 도구 36종을 제공합니다.",
+        "th": "8 MIT Agent Skills และเซิร์ฟเวอร์ Streamable HTTP MCP (https://tools.bump.fm/api/mcp) พร้อมเครื่องมือด้านเสียงและดนตรี 36 รายการ ทั้งมาสเตอริ่ง วัดความดัง LUFS ตรวจ BPM/คีย์ ตรวจไฟล์สเต็ม ตรวจสอบค่าลิขสิทธิ์ CSV และแปลงไลบรารี DJ",
+        "vi": "8 MIT Agent Skills và máy chủ Streamable HTTP MCP (https://tools.bump.fm/api/mcp) cung cấp 36 công cụ mastering âm thanh, đo LUFS EBU R128, phát hiện BPM/tone, kiểm tra stem, kiểm toán CSV tiền bản quyền, chuyển đổi thư viện DJ và thiết lập guitar.",
+        "id": "8 MIT Agent Skills dan server Remote Streamable HTTP MCP (https://tools.bump.fm/api/mcp) dengan 36 alat mastering audio, pengukuran LUFS EBU R128, deteksi BPM/kunci, audit stem, audit CSV royalti, konversi pustaka DJ, dan utilitas rig gitar.",
+        "es": "Ocho Agent Skills MIT y un servidor remoto Streamable HTTP MCP (https://tools.bump.fm/api/mcp) con 36 herramientas deterministas de masterización de audio, medición LUFS EBU R128, detección de BPM/tonalidad, revisión de stems, auditoría CSV de regalías, migración DJ y física de equipos de guitarra.",
+        "fr": "Huit Agent Skills MIT et un serveur Streamable HTTP MCP distant (https://tools.bump.fm/api/mcp) exposant 36 outils déterministes de mastering audio, mesure LUFS EBU R128, détection BPM/tonalité, préparation de stems, audit CSV de redevances, conversion de bibliothèques DJ et physique de matériel guitare.",
+        "de": "Acht MIT Agent Skills und ein Remote Streamable HTTP MCP-Server (https://tools.bump.fm/api/mcp) mit 36 deterministischen Tools für Audio-Mastering, EBU-R128-LUFS-Messung, BPM/Tonart-Erkennung, Stem-Prüfung, Tantiemen-CSV-Audits, DJ-Bibliothekskonvertierung und Gitarren-Rig-Physik.",
+        "it": "Otto Agent Skills MIT e un server Streamable HTTP MCP remoto (https://tools.bump.fm/api/mcp) con 36 strumenti deterministici per mastering audio, misurazione LUFS EBU R128, rilevamento BPM/tonalità, verifica stem, audit CSV royalty, conversione librerie DJ e fisica per rig chitarra.",
+        "pt": "Oito Agent Skills MIT e um servidor Streamable HTTP MCP remoto (https://tools.bump.fm/api/mcp) com 36 ferramentas determinísticas de masterização de áudio, medição LUFS EBU R128, detecção de BPM/tom, preparo de stems, auditoria CSV de royalties, migração de bibliotecas DJ e física de equipamentos de guitarra.",
+        "ru": "Восемь Agent Skills под лицензией MIT и удалённый Streamable HTTP MCP-сервер (https://tools.bump.fm/api/mcp) с 36 детерминированными инструментами для мастеринга, измерения LUFS EBU R128, определения BPM/тональности, проверки стемов, аудита CSV роялти, конвертации DJ-библиотек и расчётов гитарного оборудования.",
+        "ar": "ثماني مهارات Agent Skills بترخيص MIT وخادم Streamable HTTP MCP عن بُعد (https://tools.bump.fm/api/mcp) يوفّر 36 أداة حتمية لماسترينغ الصوت وقياس LUFS وكشف BPM والمفتاح وتدقيق الملفات الصوتية وعوائد البث وتحويل مكتبات DJ ومعدات الغيتار."
+      },
+      "notes": {
+        "en": "Browser web tools at https://tools.bump.fm are free with no signup; MCP initialize/tools/list are open and tools/call uses a free Bump.fm Artist Account (OAuth 2.1 or Bearer key).",
+        "zh": "https://tools.bump.fm 网页版 36 个工具完全免费且免注册；MCP 的 initialize/tools/list 免鉴权，tools/call 使用免费 Bump.fm Artist 账号（OAuth 2.1 或 Bearer Token）。",
+        "tw": "https://tools.bump.fm 網頁版 36 個工具完全免費且免註冊；MCP 的 initialize/tools/list 免鑑權，tools/call 使用免費 Bump.fm Artist 帳號（OAuth 2.1 或 Bearer Token）。",
+        "ja": "https://tools.bump.fm のブラウザツールは登録不要で無料。MCP は initialize/tools/list が認証不要、tools/call は無料の Bump.fm Artist アカウント（OAuth 2.1 または Bearer トークン）を使用。",
+        "ko": "https://tools.bump.fm 웹 도구는 가입 없이 무료이며, MCP의 initialize/tools/list는 인증이 필요 없고 tools/call은 무료 Bump.fm Artist 계정(OAuth 2.1 또는 Bearer 토큰)을 사용합니다.",
+        "th": "เครื่องมือบนเว็บที่ https://tools.bump.fm ใช้งานฟรีโดยไม่ต้องสมัครสมาชิก ส่วน MCP เปิดให้ initialize/tools/list โดยไม่ต้องยืนยันตัวตน และ tools/call ใช้บัญชี Bump.fm Artist ฟรี",
+        "vi": "Bộ công cụ web tại https://tools.bump.fm miễn phí không cần đăng ký; MCP mở initialize/tools/list không cần xác thực và tools/call dùng tài khoản Bump.fm Artist miễn phí.",
+        "id": "Alat web di https://tools.bump.fm gratis tanpa daftar; MCP initialize/tools/list terbuka tanpa autentikasi dan tools/call memakai akun Bump.fm Artist gratis.",
+        "es": "Las herramientas web en https://tools.bump.fm son gratuitas sin registro; en MCP, initialize/tools/list son abiertos y tools/call usa una cuenta gratuita de artista Bump.fm (OAuth 2.1 o Bearer).",
+        "fr": "Les outils web sur https://tools.bump.fm sont gratuits sans inscription ; sur MCP, initialize/tools/list sont ouverts et tools/call utilise un compte artiste Bump.fm gratuit (OAuth 2.1 ou Bearer).",
+        "de": "Die Web-Tools auf https://tools.bump.fm sind kostenlos ohne Anmeldung; bei MCP sind initialize/tools/list offen und tools/call nutzt ein kostenloses Bump.fm-Artist-Konto (OAuth 2.1 oder Bearer).",
+        "it": "Gli strumenti web su https://tools.bump.fm sono gratuiti senza registrazione; su MCP initialize/tools/list sono aperti e tools/call usa un account artista Bump.fm gratuito (OAuth 2.1 o Bearer).",
+        "pt": "As ferramentas web em https://tools.bump.fm são gratuitas sem cadastro; no MCP, initialize/tools/list são abertos e tools/call usa uma conta gratuita de artista Bump.fm (OAuth 2.1 ou Bearer).",
+        "ru": "Веб-инструменты на https://tools.bump.fm бесплатны без регистрации; в MCP initialize/tools/list открыты, а tools/call использует бесплатный аккаунт Bump.fm Artist (OAuth 2.1 или Bearer).",
+        "ar": "أدوات الويب على https://tools.bump.fm مجانية دون تسجيل؛ أما MCP فيفتح initialize/tools/list دون مصادقة ويستخدم tools/call حساب Bump.fm Artist مجانيًا."
       }
     }
   ]

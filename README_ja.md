@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Skill 数 | 68 |
+| Skill 数 | 69 |
 | カテゴリ数 | 8 |
-| 最終更新 | 2026-07-14 |
+| 最終更新 | 2026-12-26 |
 
 ## 注目 Skill
 
@@ -361,6 +361,13 @@ Codex が他の Skill を見つけ、組み合わせ、作成するのを助け�
   カット、トランジション、字幕、B-roll、ポストプロダクション向け AI 動画編集 Skill。  
   タグ: `Video` `Editing` `AI`  
   ソース: SkillsMP · 人気指標: SkillsMP で 52 stars、3 forks。
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  8 つの MIT Agent Skills とリモート Streamable HTTP MCP サーバー（https://tools.bump.fm/api/mcp）。マスタリング、EBU R128 LUFS 測定、BPM/キー検出、ステム検証、印税 CSV 監査、DJ ライブラリ変換、ギターリグ計算など 36 の確定論的音楽ツールを提供。  
+  タグ: `Audio` `Mastering` `LUFS` `MCP`  
+  ソース: GitHub · 人気指標: skills.sh（skills.sh/bumpintopresent/bump-tools-mcp）および公式 MCP Registry（fm.bump.tools/bump-tools）に公開。  
+  インストール: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  メモ: https://tools.bump.fm のブラウザツールは登録不要で無料。MCP は initialize/tools/list が認証不要、tools/call は無料の Bump.fm Artist アカウント（OAuth 2.1 または Bearer トークン）を使用。
 
 ### ブラウザ自動化とテスト
 

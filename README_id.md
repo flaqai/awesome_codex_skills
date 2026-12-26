@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Total Skill | 68 |
+| Total Skill | 69 |
 | Kategori | 8 |
-| Terakhir diperbarui | 2026-07-14 |
+| Terakhir diperbarui | 2026-12-26 |
 
 ## Skill Unggulan
 
@@ -361,6 +361,13 @@ Skill kreatif untuk gambar, audio, video, visual marketing, dan produksi media.
   Skill editing video AI untuk potongan, transisi, caption, b-roll, dan post-production.  
   Tag: `Video` `Editing` `AI`  
   Sumber: SkillsMP · Popularitas: SkillsMP menampilkan 52 stars, 3 forks.
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  8 MIT Agent Skills dan server Remote Streamable HTTP MCP (https://tools.bump.fm/api/mcp) dengan 36 alat mastering audio, pengukuran LUFS EBU R128, deteksi BPM/kunci, audit stem, audit CSV royalti, konversi pustaka DJ, dan utilitas rig gitar.  
+  Tag: `Audio` `Mastering` `LUFS` `MCP`  
+  Sumber: GitHub · Popularitas: Dipublikasikan di skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) dan Official MCP Registry (fm.bump.tools/bump-tools).  
+  Instal: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  Catatan: Alat web di https://tools.bump.fm gratis tanpa daftar; MCP initialize/tools/list terbuka tanpa autentikasi dan tools/call memakai akun Bump.fm Artist gratis.
 
 ### Otomasi Browser & Pengujian
 

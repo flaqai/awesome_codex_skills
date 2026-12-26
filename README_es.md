@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Total de Skills | 68 |
+| Total de Skills | 69 |
 | Categorías | 8 |
-| Última actualización | 2026-07-14 |
+| Última actualización | 2026-12-26 |
 
 ## Skills destacados
 
@@ -361,6 +361,13 @@ Skills creativos para imágenes, audio, video, visuales de marketing y producci�
   Skill de edición de video IA para cortes, transiciones, subtítulos, b-roll y postproducción.  
   Etiquetas: `Video` `Editing` `AI`  
   Fuente: SkillsMP · Popularidad: SkillsMP muestra 52 stars, 3 forks.
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  Ocho Agent Skills MIT y un servidor remoto Streamable HTTP MCP (https://tools.bump.fm/api/mcp) con 36 herramientas deterministas de masterización de audio, medición LUFS EBU R128, detección de BPM/tonalidad, revisión de stems, auditoría CSV de regalías, migración DJ y física de equipos de guitarra.  
+  Etiquetas: `Audio` `Mastering` `LUFS` `MCP`  
+  Fuente: GitHub · Popularidad: Publicado en skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) y en el Official MCP Registry (fm.bump.tools/bump-tools).  
+  Instalar: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  Notas: Las herramientas web en https://tools.bump.fm son gratuitas sin registro; en MCP, initialize/tools/list son abiertos y tools/call usa una cuenta gratuita de artista Bump.fm (OAuth 2.1 o Bearer).
 
 ### Automatización del navegador y pruebas
 

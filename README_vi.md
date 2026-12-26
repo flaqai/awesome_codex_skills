@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| Tổng số Skill | 68 |
+| Tổng số Skill | 69 |
 | Số danh mục | 8 |
-| Cập nhật cuối | 2026-07-14 |
+| Cập nhật cuối | 2026-12-26 |
 
 ## Skill nổi bật
 
@@ -361,6 +361,13 @@ Skill sáng tạo cho hình ảnh, âm thanh, video, hình ảnh marketing và s
   Skill chỉnh sửa video AI cho cắt ghép, chuyển cảnh, phụ đề, B-roll và hậu kỳ.  
   Thẻ: `Video` `Editing` `AI`  
   Nguồn: SkillsMP · Độ phổ biến: SkillsMP hiển thị 52 stars, 3 forks.
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  8 MIT Agent Skills và máy chủ Streamable HTTP MCP (https://tools.bump.fm/api/mcp) cung cấp 36 công cụ mastering âm thanh, đo LUFS EBU R128, phát hiện BPM/tone, kiểm tra stem, kiểm toán CSV tiền bản quyền, chuyển đổi thư viện DJ và thiết lập guitar.  
+  Thẻ: `Audio` `Mastering` `LUFS` `MCP`  
+  Nguồn: GitHub · Độ phổ biến: Đã xuất bản trên skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) và Official MCP Registry (fm.bump.tools/bump-tools).  
+  Cài đặt: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  Ghi chú: Bộ công cụ web tại https://tools.bump.fm miễn phí không cần đăng ký; MCP mở initialize/tools/list không cần xác thực và tools/call dùng tài khoản Bump.fm Artist miễn phí.
 
 ### Tự động hóa trình duyệt & Kiểm thử
 

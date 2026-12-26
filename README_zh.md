@@ -56,10 +56,10 @@
 
 | Metric | Count |
 |---|---:|
-| Skill 总数 | 88 |
+| Skill 总数 | 89 |
 | 分类数 | 8 |
 | 中文原生 Skill | 20 |
-| 最后更新 | 2026-07-14 |
+| 最后更新 | 2026-12-26 |
 
 ## 精选 Skill
 
@@ -510,6 +510,13 @@
   AI 视频剪辑 Skill，用于剪切、转场、字幕、B-roll 建议和后期制作工作流。  
   标签: `Video` `Editing` `AI`  
   来源: SkillsMP · 热度: SkillsMP 显示 52 stars、3 forks。
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  8 个 MIT Agent Skills 与远程 Streamable HTTP MCP 服务（https://tools.bump.fm/api/mcp），提供 36 个确定性音频母带、EBU R128 LUFS 响度测量、BPM/调性检测、封面核验、分轨质检、分账单、版税 CSV 审计、DJ 曲库转换与吉他设备工具。  
+  标签: `Audio` `Mastering` `LUFS` `MCP`  
+  来源: GitHub · 热度: 已发布至 skills.sh（skills.sh/bumpintopresent/bump-tools-mcp）及官方 MCP Registry（fm.bump.tools/bump-tools）。  
+  安装: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  注意: https://tools.bump.fm 网页版 36 个工具完全免费且免注册；MCP 的 initialize/tools/list 免鉴权，tools/call 使用免费 Bump.fm Artist 账号（OAuth 2.1 或 Bearer Token）。
 
 ### 浏览器自动化与测试
 

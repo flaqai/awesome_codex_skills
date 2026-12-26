@@ -52,9 +52,9 @@
 
 | Metric | Count |
 |---|---:|
-| จำนวน Skill | 68 |
+| จำนวน Skill | 69 |
 | จำนวนหมวดหมู่ | 8 |
-| อัปเดตล่าสุด | 2026-07-14 |
+| อัปเดตล่าสุด | 2026-12-26 |
 
 ## Skill แนะนำ
 
@@ -361,6 +361,13 @@ Skill สร้างสรรค์สำหรับภาพ เสียง 
   Skill ตัดต่อวิดีโอ AI สำหรับ cuts transitions captions b-roll และ post-production  
   แท็ก: `Video` `Editing` `AI`  
   แหล่งที่มา: SkillsMP · ความนิยม: SkillsMP แสดง 52 stars, 3 forks
+
+- **[Bump Tools Audio Mastering & Music Rig MCP](https://github.com/BumpIntoPresent/bump-tools-mcp)**  
+  8 MIT Agent Skills และเซิร์ฟเวอร์ Streamable HTTP MCP (https://tools.bump.fm/api/mcp) พร้อมเครื่องมือด้านเสียงและดนตรี 36 รายการ ทั้งมาสเตอริ่ง วัดความดัง LUFS ตรวจ BPM/คีย์ ตรวจไฟล์สเต็ม ตรวจสอบค่าลิขสิทธิ์ CSV และแปลงไลบรารี DJ  
+  แท็ก: `Audio` `Mastering` `LUFS` `MCP`  
+  แหล่งที่มา: GitHub · ความนิยม: เผยแพร่บน skills.sh (skills.sh/bumpintopresent/bump-tools-mcp) และ Official MCP Registry (fm.bump.tools/bump-tools)  
+  ติดตั้ง: `npx skills add BumpIntoPresent/bump-tools-mcp -a codex`  
+  หมายเหตุ: เครื่องมือบนเว็บที่ https://tools.bump.fm ใช้งานฟรีโดยไม่ต้องสมัครสมาชิก ส่วน MCP เปิดให้ initialize/tools/list โดยไม่ต้องยืนยันตัวตน และ tools/call ใช้บัญชี Bump.fm Artist ฟรี
 
 ### ระบบอัตโนมัติของเบราว์เซอร์และการทดสอบ
 

@@ -157,6 +157,7 @@
 Skills that help Codex find, compose, or create other skills.
 
 - **[Find Skills](https://orangebot.ai/s/find-skills)**  
+- [persona-pack](https://github.com/Artificial-Persona/persona-pack) - MIT-licensed zero-dependency CLI to preview, install, and check shared `SKILL.md` packs across Claude Code and Codex without drift.
   A discovery skill that helps Codex find, compare, and choose useful skills at the start of a task.  
   Tags: `AI Agent` `Discovery` `Tooling`  
   Source: OrangeBot · Popularity: 751.5k weekly installs, 6,390 stars, 707 forks on OrangeBot.  
